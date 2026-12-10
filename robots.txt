@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /en/booking-thanks.html
+
+Sitemap: https://fizik-site.vercel.app/sitemap.xml
