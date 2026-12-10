@@ -1,5 +1,6 @@
+# Preview build of the Fizik site — NOT the clinic's live site.
+# Keep the whole preview out of search engines.
 User-agent: *
-Allow: /
-Disallow: /en/booking-thanks.html
+Disallow: /
 
-Sitemap: https://fizik-site.vercel.app/sitemap.xml
+# The real site keeps its own robots.txt and sitemap.
